@@ -1,0 +1,236 @@
+{
+  "product_configs": {
+    "comfort_colors_1717": {
+      "name": "Comfort Colors 1717 Unisex T-Shirt",
+      "blueprint_id": 706,
+      "print_provider_id": 99,
+      "default_price": 3400,
+      "file_pattern": "{city_name}_{image_color}_Norman_Fat.png",
+      "design_folder": "",
+      "title_template": "{city_name} 01",
+      "variants": [
+        {
+          "id": 73201,
+          "color": "Navy",
+          "size": "M",
+          "price": 3400,
+          "image_color": "Ivory",
+          "image_properties": {
+            "x": 71,
+            "y": 10,
+            "height": 2,
+            "scale": 1.0,
+            "angle": 0
+          }
+        },
+        {
+          "id": 78897,
+          "color": "Blue Spruce",
+          "size": "M",
+          "price": 3400,
+          "image_color": "Orange",
+          "image_properties": {
+            "x": 71,
+            "y": 10,
+            "height": 2,
+            "scale": 1.0,
+            "angle": 0
+          }
+        },
+        {
+          "id": 78922,
+          "color": "Chambray",
+          "size": "M",
+          "price": 3400,
+          "image_color": "Green",
+          "image_properties": {
+            "x": 71,
+            "y": 10,
+            "height": 2,
+            "scale": 1.0,
+            "angle": 0
+          }
+        },
+        {
+          "id": 78992,
+          "color": "Ivory",
+          "size": "M",
+          "price": 3400,
+          "image_color": "Red",
+          "image_properties": {
+            "x": 100,
+            "y": 50,
+            "height": 3.0,
+            "scale": 1.2,
+            "angle": 15
+          }
+        },
+        {
+          "id": 79047,
+          "color": "Pepper",
+          "size": "M",
+          "price": 3400,
+          "image_color": "Ivory",
+          "image_properties": {
+            "x": 71,
+            "y": 10,
+            "height": 2,
+            "scale": 1.0,
+            "angle": 0
+          }
+        }
+      ]
+    },
+    "lane_seven_LS14004": {
+      "name": "Lane Seven LS 14004 Unisex Sweatshirt",
+      "blueprint_id": 446,
+      "print_provider_id": 99,
+      "default_price": 5500,
+      "file_pattern": "{city_name}_{image_color}_Golliga_Single.png",
+      "design_folder": "/Users/clintmcmahon/Library/CloudStorage/GoogleDrive-clint.mcmahon@gmail.com/.shortcut-targets-by-id/1-F1NFhkY1ezZcTNqEN_hSC9RYCiPU2fQ/Big Little Cities/Design Files/Final Golliga PNGs/Brand Lane Seven Single Print/Round 2",
+      "title_template": "{city_name} 02 Sweatshirt",
+      "variants": [
+        {
+          "id": 62616,
+          "color": "Charcoal Heather",
+          "size": "S",
+          "price": 5500,
+          "image_color": "Ivory",
+          "image_properties": {
+            "x": 0.7,
+            "y": 0.2,
+            "height": 1.0,
+            "scale": 1.0,
+            "angle": 0
+          }
+        },
+        {
+          "id": 62622,
+          "color": "Charcoal Heather",
+          "size": "M",
+          "price": 5500,
+          "image_color": "Ivory",
+          "image_properties": {
+            "x": 0.7,
+            "y": 0.2,
+            "height": 1.0,
+            "scale": 1.0,
+            "angle": 0
+          }
+        },
+        {
+          "id": 62628,
+          "color": "Charcoal Heather",
+          "size": "L",
+          "price": 5500,
+          "image_color": "Ivory",
+          "image_properties": {
+            "x": 0.7,
+            "y": 0.2,
+            "height": 1.0,
+            "scale": 1.0,
+            "angle": 0
+          }
+        },
+        {
+          "id": 62634,
+          "color": "Charcoal Heather",
+          "size": "XL",
+          "price": 5500,
+          "image_color": "Ivory",
+          "image_properties": {
+            "x": 0.7,
+            "y": 0.2,
+            "height": 1.0,
+            "scale": 1.0,
+            "angle": 0
+          }
+        },
+        {
+          "id": 62640,
+          "color": "Charcoal Heather",
+          "size": "2XL",
+          "price": 5500,
+          "image_color": "Ivory",
+          "image_properties": {
+            "x": 0.7,
+            "y": 0.2,
+            "height": 1.0,
+            "scale": 1.0,
+            "angle": 0
+          }
+        },
+        {
+          "id": 62619,
+          "color": "Oatmeal Heather",
+          "size": "S",
+          "price": 5500,
+          "image_color": "Red",
+          "image_properties": {
+            "x": 0.7,
+            "y": 0.2,
+            "height": 1.0,
+            "scale": 1.0,
+            "angle": 0
+          }
+        },
+        {
+          "id": 62625,
+          "color": "Oatmeal Heather",
+          "size": "M",
+          "price": 5500,
+          "image_color": "Red",
+          "image_properties": {
+            "x": 0.7,
+            "y": 0.2,
+            "height": 1.0,
+            "scale": 1.0,
+            "angle": 0
+          }
+        },
+        {
+          "id": 62631,
+          "color": "Oatmeal Heather",
+          "size": "L",
+          "price": 5500,
+          "image_color": "Red",
+          "image_properties": {
+            "x": 0.7,
+            "y": 0.2,
+            "height": 1.0,
+            "scale": 1.0,
+            "angle": 0
+          }
+        },
+        {
+          "id": 62637,
+          "color": "Oatmeal Heather",
+          "size": "XL",
+          "price": 5500,
+          "image_color": "Red",
+          "image_properties": {
+            "x": 0.7,
+            "y": 0.2,
+            "height": 1.0,
+            "scale": 1.0,
+            "angle": 0
+          }
+        },
+        {
+          "id": 62643,
+          "color": "Oatmeal Heather",
+          "size": "2XL",
+          "price": 5500,
+          "image_color": "Red",
+          "image_properties": {
+            "x": 0.7,
+            "y": 0.2,
+            "height": 1.0,
+            "scale": 1.0,
+            "angle": 0
+          }
+        }
+      ]
+    }
+  }
+}
